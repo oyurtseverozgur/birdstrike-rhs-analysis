@@ -1,0 +1,10 @@
+
+## Usage
+Open `RHS_Analysis.ipynb` in Jupyter or Google Colab, update the file path, and run all cells.
+
+## Data Source
+[FAA Wildlife Strike Database](https://wildlife.faa.gov)
+
+## Citation
+If you use this code, please cite:
+Yıldırım, G., & Yurtsever, Ö. (2026). Species-Level Risk Assessment in Aviation Wildlife Strikes: Development of a Composite Relative Hazard Score (RHS) Framework. *Reliability Engineering & System Safety* (under review).
